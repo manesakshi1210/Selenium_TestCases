@@ -1,0 +1,9 @@
+#-------> Login Credentials <--------
+
+username=sakshi.mane23@pcu.edu.in
+password=sakshiM1210
+
+#-------> Application URL <--------
+
+app_path=https://yesitrains.com/yesitrains/login
+dashboard_path=https://yesitrains.com/yesitrains/user-profile
